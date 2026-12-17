@@ -23,7 +23,7 @@ Recommended dashboard selections (local handling must still be disclosed):
 
 - **Web history: select.** BookmarkFlow handles bookmark URLs and the current page URL, hostname, and path locally for bookmark matching, per-site visibility, sensitive-site hiding when enabled, admin-page docking, and the user-opened add-bookmark form. This data is not sent to the developer.
 - **Website content: select.** BookmarkFlow handles bookmark titles, the current page title used for bookmark matching and to prefill the user-opened add form, and text intentionally submitted through the new-tab search field. The content script also performs a bounded local inspection of element geometry, computed positioning styles, and selected body classes to keep the expanded bar from covering fixed top navigation. Page and bookmark content stays local; a submitted search is sent by Chrome to the user's existing default search provider.
-- **User activity: leave unselected.** BookmarkFlow does not persist click counts, mouse position, scrolling, network monitoring, or keystroke logs. New-tab scroll position is not stored.
+- **User activity: leave unselected.** BookmarkFlow does not collect, track, or transmit clickstreams, mouse position, scrolling, network monitoring, or keystroke logs. New-tab scroll position is not stored; optional per-bookmark visit counters used solely for local "Most Visited" sorting and folder menu badges remain strictly in device-local Chrome storage and never leave the browser.
 - Personal communications: not collected by the developer.
 - Location: not collected.
 - Authentication information: not collected.

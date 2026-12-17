@@ -12,7 +12,7 @@ Spotlight command palette and instant #tag filtering.
 
 4
 00:00:17,000 --> 00:00:24,000
-100% local-first privacy. Zero tracking. Zero cloud.
+100% on-device privacy. Zero tracking. Zero cloud.
 
 5
 00:00:24,000 --> 00:00:32,000
