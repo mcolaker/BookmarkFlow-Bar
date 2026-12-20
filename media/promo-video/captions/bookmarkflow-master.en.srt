@@ -24,7 +24,7 @@ Focused new tab with dynamic themes and midnight wallpapers.
 
 7
 00:00:47,000 --> 00:00:53,000
-100% local-first privacy. Zero tracking. Zero cloud bloat.
+100% on-device privacy. Zero tracking. Zero cloud bloat.
 
 8
 00:00:53,000 --> 00:00:58,000

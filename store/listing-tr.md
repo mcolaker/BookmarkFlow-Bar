@@ -86,9 +86,11 @@ BookmarkFlow Bar; özelleştirilebilir sayfa içi çubuk, aranabilir palet, klas
 ## İzin gerekçeleri
 
 - `bookmarks`: Görüntüleme, arama, klasörler ve kullanıcı tarafından başlatılan yer imi işlemleri için kullanıcının Chrome yer imi ağacını okur ve yönetir.
-- `storage`: Yerleşim, görünüm, ilk kurulum, görünürlük ve cihazda yerel tutulan klasör/site tercihlerini kaydeder.
+- `storage`: Yerleşim, görünüm, ilk kurulum, görünürlük ve cihazda yerel tutulan klasör, site ve ziyaret sayacı tercihlerini kaydeder.
 - `favicon`: Harici bir ikon hizmetine bağlanmadan Chrome tarafından yönetilen yer imi favicon'larını gösterir.
 - `search`: Kullanıcının yeni sekmede gönderdiği web aramalarını Chrome'da seçili varsayılan arama sağlayıcısına iletir.
+- `tabs`: Yalnızca kullanıcı "Açık sekmeleri klasöre kaydet" (Stash Tabs) eylemini açıkça tetiklediğinde açık sekmelerin başlık ve adreslerini okur ve bunları cihazda yerel olarak bir yer imi klasörüne kaydeder.
+- `scripting`: Eklenti kurulduğunda veya ilk gizlilik onayı verildiğinde halihazırda açık HTTP/HTTPS sekmelerine yer imi çubuğunu ekler; böylece kullanıcının tarayıcıyı yeniden başlatmasına veya mevcut sekmeleri elle yenilemesine gerek kalmaz.
 - `<all_urls>`: İsteğe bağlı yer imi arayüzünü normal web sitelerinde gösterir; Chrome tarafından korunan sayfalara erişilemez.
 
 ## Mağaza girişi notu

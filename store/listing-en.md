@@ -86,7 +86,9 @@ BookmarkFlow Bar improves access to and organization of the user's existing Chro
 ## Permission rationale
 
 - `bookmarks`: Reads and manages the user's bookmark tree for display, search, folders, and user-initiated bookmark actions.
-- `storage`: Saves layout, appearance, onboarding, visibility, and local folder/site preferences.
+- `storage`: Saves layout, appearance, onboarding, visibility, and local folder, site, and visit-counter preferences.
 - `favicon`: Displays Chrome-managed bookmark favicons without using an external icon service.
 - `search`: Sends user-submitted new-tab web searches to the default search provider already selected in Chrome.
+- `tabs`: Reads titles and URLs of open tabs only when the user explicitly triggers "Save all tabs to folder" (Stash Tabs), saving them locally into a bookmark folder.
+- `scripting`: Injects the in-page bookmark bar into already-open HTTP/HTTPS tabs upon installation or when initial consent is granted, so users do not need to restart the browser or manually reload existing tabs.
 - `<all_urls>`: Shows the optional bookmark interface on ordinary websites, with global and per-site visibility controls; Chrome-protected pages remain inaccessible.

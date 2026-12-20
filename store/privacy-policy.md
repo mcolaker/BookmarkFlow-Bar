@@ -12,7 +12,7 @@ On first use after installation or this privacy update, BookmarkFlow keeps bookm
 
 On regular web pages, BookmarkFlow Bar processes the current page URL, hostname, path, and title locally for current-page bookmark matching, per-site visibility, optional sensitive-site hiding, admin-page docking, and to prefill the add-bookmark form when the user opens it. The content script also performs a bounded local inspection of element geometry, computed positioning styles, and selected body classes so the expanded bar can avoid covering fixed top navigation. This page information is not sent to Maprins Games and is not saved as a bookmark unless the user confirms the add action.
 
-BookmarkFlow Bar stores general display preferences using Chrome storage sync, so Chrome may synchronize those preferences between the user's signed-in browsers when browser sync is enabled. Per-site hide choices, pinned-folder choices, and per-folder colors are stored only in Chrome's device-local storage and are not synchronized because Chrome bookmark IDs are profile-specific.
+BookmarkFlow Bar stores general display preferences using Chrome storage sync, so Chrome may synchronize those preferences between the user's signed-in browsers when browser sync is enabled. Per-site hide choices, pinned-folder choices, optional per-bookmark visit counters, and per-folder colors are stored only in Chrome's device-local storage and are not synchronized because Chrome bookmark IDs are profile-specific.
 
 ## Data collection and sharing
 
@@ -20,9 +20,9 @@ Maprins Games does not collect, receive, sell, rent, or share extension user dat
 
 BookmarkFlow Bar does not send bookmark data, browsing data, settings, or analytics to Maprins Games. Chrome may synchronize general display preferences through the user's Chrome Sync account; BookmarkFlow Bar does not operate or receive data from that service.
 
-Bookmark rendering and bookmark management happen locally in the browser. Per-site hide choices, pinned-folder choices, and per-folder colors remain on the device; Chrome handles any optional synchronization of general display preferences.
+Bookmark rendering and bookmark management happen locally in the browser. Per-site hide choices, pinned-folder choices, optional per-bookmark visit counters, and per-folder colors remain on the device; Chrome handles any optional synchronization of general display preferences.
 
-BookmarkFlow does not persist click counts, mouse position, keystrokes, or scroll position.
+BookmarkFlow does not track, log, or transmit browsing analytics, mouse position, keystrokes, or scroll position. Optional per-bookmark visit counters used for on-device "Most Visited" sorting and folder menu badges stay strictly in device-local Chrome storage and are never transmitted or synchronized.
 
 ## Limited Use compliance
 
@@ -41,9 +41,11 @@ The bookmark search palette can hide default suggestions while the search field 
 BookmarkFlow Bar uses these permissions:
 
 - `bookmarks`: read the user's Bookmark Bar and bookmark folders, and create, move, or delete bookmarks only after explicit user actions.
-- `storage`: save general preferences through Chrome Sync storage and keep per-site hide choices, pinned-folder choices, and per-folder colors in device-local Chrome storage.
+- `storage`: save general preferences through Chrome Sync storage and keep per-site hide choices, pinned-folder choices, optional per-bookmark visit counters, and per-folder colors in device-local Chrome storage.
 - `favicon`: show favicons for bookmark URLs.
 - `search`: send user-submitted new-tab searches to the default search provider already selected in Chrome.
+- `tabs`: read titles and URLs of open tabs only when the user explicitly triggers "Save all tabs to folder" (Stash Tabs), saving them locally into a bookmark folder.
+- `scripting`: inject the in-page bookmark bar into already-open HTTP/HTTPS tabs upon installation or when the user grants initial data consent, so users do not need to restart the browser or manually reload tabs.
 - `<all_urls>` content script access: display the bar on regular web pages and locally evaluate the limited page context needed for current-page matching, visibility rules, and non-overlapping placement.
 
 ## Optional login and payment page hiding
